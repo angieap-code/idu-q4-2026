@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luna Jaguar &amp; Copán | Centro Turístico de Honduras</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            noche: {
+              950: '#090b10',
+              900: '#111622',
+              800: '#1c2333',
+              700: '#2d3748',
+              600: '#475569',
+              500: '#64748b',
+              300: '#cbd5e1',
+              200: '#e2e8f0',
+              100: '#f1f5f9',
+            },
+            oceano: {
+              950: '#082f49',
+              900: '#0c4a6e',
+              800: '#075985',
+              700: '#0369a1',
+              400: '#38bdf8',
+              200: '#bae6fd',
+              100: '#e0f2fe',
+            },
+            terracota: {
+              700: '#9a3412',
+              600: '#c2410c',
+              500: '#ea580c',
+              400: '#fb923c',
+              200: '#fed7aa',
+              100: '#ffedd5',
+            },
+            bosque: {
+              800: '#14532d',
+              700: '#15803d',
+              600: '#16a34a',
+              100: '#dcfce7',
+            },
+            lienzo: {
+              blanco: '#ffffff',
+              suave: '#f8fafc',
+            },
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            cursiva: ['"Lora"', 'Georgia', 'serif'],
+          },
+          borderRadius: {
+            tarjeta: '0.75rem',
+            panel: '1rem',
+            boton: '0.5rem',
+            pildora: '9999px',
+          },
+          boxShadow: {
+            suave: '0 1px 2px 0 rgb(0 0 0 / 0.05)',
+            medio: '0 4px 6px -1px rgb(0 0 0 / 0.1)',
+            elevado: '0 20px 25px -5px rgb(0 0 0 / 0.12)',
+          },
+          spacing: {
+            seccion: '4rem',
+            hero: '5rem',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body id="inicio" class="bg-lienzo-suave text-noche-900 font-sans antialiased">
+
+  <!-- HEADER & NAVEGACIÓN (Bloque BEM: .site-header) -->
+  <header aria-label="Encabezado principal" class="site-header sticky top-0 z-50 bg-noche-950 text-lienzo-blanco">
+    <div class="site-header__container w-full pl-0 pr-6 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+
+      <!-- Título / Marca -->
+      <a
+        href="#inicio"
+        aria-label="Luna Jaguar Copán Ruinas, volver al inicio"
+        class="site-header__brand self-start md:justify-start inline-flex items-center gap-3 text-xl tracking-wide text-lienzo-blanco"
+      >
+        <img
+          src="LOGO.jpeg"
+          alt="Logo de Luna Jaguar Copán Ruinas"
+          class="site-header__logo h-20 w-20 object-contain rounded-boton"
+        />
+        <span class="site-header__title font-sans font-bold uppercase">LUNA JAGUAR</span>
+        <span class="site-header__separator text-noche-500 mx-1.5" aria-hidden="true">|</span>
+        <span class="site-header__subtitle font-cursiva italic font-normal text-lienzo-blanco">Copán Ruinas</span>
+      </a>
+
+      <!-- Barra de Navegación -->
+      <nav aria-label="Navegación principal" class="site-header__nav">
+        <ul class="site-header__menu flex flex-wrap items-center gap-6 text-sm font-medium">
+          <li class="site-header__item">
+            <a href="#inicio" class="site-header__link text-lienzo-blanco hover:text-oceano-400 transition">
+              Inicio
+            </a>
+          </li>
+          <li class="site-header__item">
+            <a href="#galeria" class="site-header__link text-lienzo-blanco hover:text-oceano-400 transition">
+              Galería
+            </a>
+          </li>
+          <li class="site-header__item">
+            <a href="#actividades" class="site-header__link text-lienzo-blanco hover:text-oceano-400 transition">
+              Actividades
+            </a>
+          </li>
+          <li class="site-header__item">
+            <a href="#video-transcripcion" class="site-header__link text-lienzo-blanco hover:text-oceano-400 transition">
+              Conoce Luna Jaguar
+            </a>
+          </li>
+          <li class="site-header__item">
+            <a href="#contacto" class="site-header__link text-lienzo-blanco hover:text-oceano-400 transition">
+              Contacto
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- GALERÍA DE FOTOS -->
+  <section
+    id="galeria"
+    aria-label="Galería de fotos de Luna Jaguar"
+    class="gallery bg-lienzo-suave text-noche-900 py-seccion px-4 border-y border-noche-200"
+  >
+    <div class="gallery__container max-w-6xl mx-auto">
+
+      <header class="gallery__header text-center max-w-2xl mx-auto mb-10">
+        <h2 class="gallery__title font-sans not-italic text-2xl sm:text-3xl lg:text-4xl font-bold text-oceano-950 mt-1">
+          Galería de Fotos
+        </h2>
+        <p class="gallery__subtitle text-noche-600 text-sm sm:text-base mt-2">
+          Explora nuestras aguas termales, senderos naturales y el legado arqueológico de Copán Ruinas.
+        </p>
+      </header>
+
+      <!-- Grid con Flexbox (Mobile-First: 1 columna en móvil -> 2 en sm -> 4 en lg) -->
+      <div class="gallery__grid flex flex-wrap -mx-2">
+
+        <!-- Foto 1 -->
+        <figure class="gallery__item w-full sm:w-1/2 lg:w-1/4 p-2">
+          <div class="gallery__card bg-lienzo-blanco border border-noche-200 rounded-tarjeta overflow-hidden shadow-suave h-full flex flex-col">
+            <img
+              src="aguatermal2.jpg"
+              alt="Pozas de aguas termales rodeadas de piedra y vegetación en Luna Jaguar"
+              class="gallery__img w-full h-52 object-cover"
+            />
+            <figcaption class="gallery__caption p-3 text-xs sm:text-sm font-medium text-noche-700 text-center">
+              Pozas termales naturales
+            </figcaption>
+          </div>
+        </figure>
+
+        <!-- Foto 2 -->
+        <figure class="gallery__item w-full sm:w-1/2 lg:w-1/4 p-2">
+          <div class="gallery__card bg-lienzo-blanco border border-noche-200 rounded-tarjeta overflow-hidden shadow-suave h-full flex flex-col">
+            <img
+              src="jacuzzi3.png"
+              alt="Jacuzzi natural y relajante rodeado de vegetación en Luna Jaguar"
+              class="gallery__img w-full h-52 object-cover"
+            />
+            <figcaption class="gallery__caption p-3 text-xs sm:text-sm font-medium text-noche-700 text-center">
+              Jacuzzi natural y relajante
+            </figcaption>
+          </div>
+        </figure>
+
+        <!-- Foto 3 -->
+        <figure class="gallery__item w-full sm:w-1/2 lg:w-1/4 p-2">
+          <div class="gallery__card bg-lienzo-blanco border border-noche-200 rounded-tarjeta overflow-hidden shadow-suave h-full flex flex-col">
+            <img
+              src="cueva.jpeg"
+              alt="Cuevas con aguas termales en Luna Jaguar"
+              class="gallery__img w-full h-52 object-cover"
+            />
+            <figcaption class="gallery__caption p-3 text-xs sm:text-sm font-medium text-noche-700 text-center">
+              Cuevas con aguas termales
+            </figcaption>
+          </div>
+        </figure>
+
+        <!-- Foto 4 -->
+        <figure class="gallery__item w-full sm:w-1/2 lg:w-1/4 p-2">
+          <div class="gallery__card bg-lienzo-blanco border border-noche-200 rounded-tarjeta overflow-hidden shadow-suave h-full flex flex-col">
+            <img
+              src="rotulo.jpg"
+              alt="Atesoramiento de la cultura Maya"
+              class="gallery__img w-full h-52 object-cover"
+            />
+            <figcaption class="gallery__caption p-3 text-xs sm:text-sm font-medium text-noche-700 text-center">
+              Atesoramiento de la cultura Maya
+            </figcaption>
+          </div>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVIDADES (Bloque BEM: .activities | Mobile-First Flexbox) -->
+  <section
+    id="actividades"
+    aria-label="Actividades disponibles en Luna Jaguar"
+    class="activities bg-lienzo-suave text-noche-900 py-seccion px-4"
+  >
+    <div class="activities__container max-w-6xl mx-auto">
+
+      <header class="activities__header text-center max-w-2xl mx-auto mb-12">
+        <h2 class="activities__title font-sans not-italic text-2xl sm:text-3xl font-bold text-oceano-950 mt-1">
+          Actividades
+        </h2>
+        <p class="activities__subtitle text-noche-600 text-sm sm:text-base mt-2">
+          Disfruta del descanso termal, la conexión cultural y el contacto directo con la naturaleza en Luna Jaguar.
+        </p>
+      </header>
+
+      <!-- Contenedor Flexbox (Mobile-First: 1 col en móvil -> 2 en md -> 3 en lg) -->
+      <div class="activities__grid flex flex-wrap -mx-3">
+
+        <!-- Actividad 1: Aguas termales -->
+        <article class="activity-card w-full md:w-1/2 lg:w-1/3 p-3">
+          <div class="activity-card__inner bg-lienzo-blanco border border-noche-200 rounded-tarjeta overflow-hidden shadow-suave h-full flex flex-col justify-between">
+            <div>
+              <img
+                src="flotando1.jpg"
+                alt="Pozas de aguas termales con temperatura de hasta 35 grados Celsius en Luna Jaguar"
+                class="activity-card__img w-full h-44 object-cover"
+              />
+              <div class="activity-card__body p-6">
+                <span class="activity-card__tag text-xs font-bold uppercase text-oceano-700">Temperaturas hasta 35 °C</span>
+                <h3 class="activity-card__title text-xl font-bold text-noche-900 mt-1">Aguas Termales</h3>
+                <p class="activity-card__text text-noche-600 text-sm mt-3 leading-relaxed">
+                  Relájate en aguas termales que alcanzan hasta 35 °C, ideales para soltar tensiones y descansar en un entorno natural.
+                </p>
+              </div>
+            </div>
+            <div class="activity-card__footer px-6 pb-6 pt-2">
+              <a
+                href="#contacto"
+                aria-label="Conoce más sobre Aguas Termales"
+                class="activity-card__btn inline-block w-full text-center bg-bosque-700 hover:bg-bosque-800 text-lienzo-blanco text-sm font-semibold py-2.5 px-4 rounded-boton transition"
+              >
+                Conoce más
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Actividad 2: Barro natural y vapor -->
+        <article class="activity-card w-full md:w-1/2 lg:w-1/3 p-3">
+          <div class="activity-card__inner bg-lienzo-blanco border border-noche-200 rounded-tarjeta overflow-hidden shadow-suave h-full flex flex-col justify-between">
+            <div>
+              <img
+                src="barro1.png"
+                alt="Aplicación de barro natural y vapor termal para el cuidado de la piel"
+                class="activity-card__img w-full h-44 object-cover"
+              />
+              <div class="activity-card__body p-6">
+                <span class="activity-card__tag text-xs font-bold uppercase text-oceano-700">Cuidado de la Piel</span>
+                <h3 class="activity-card__title text-xl font-bold text-noche-900 mt-1">Barro Natural y Vapor Termal</h3>
+                <p class="activity-card__text text-noche-600 text-sm mt-3 leading-relaxed">
+                  Aplica barro natural rico en beneficios para la piel y combínalo con el vapor de las aguas termales para abrir los poros y lograr una piel suave.
+                </p>
+              </div>
+            </div>
+            <div class="activity-card__footer px-6 pb-6 pt-2">
+              <a
+                href="#contacto"
+                aria-label="Conoce más sobre Barro Natural y Vapor Termal"
+                class="activity-card__btn inline-block w-full text-center bg-bosque-700 hover:bg-bosque-800 text-lienzo-blanco text-sm font-semibold py-2.5 px-4 rounded-boton transition"
+              >
+                Conoce más
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Actividad 3: Piscinas naturales -->
+        <article class="activity-card w-full md:w-1/2 lg:w-1/3 p-3">
+          <div class="activity-card__inner bg-lienzo-blanco border border-noche-200 rounded-tarjeta overflow-hidden shadow-suave h-full flex flex-col justify-between">
+            <div>
+              <img
+                src="jacuzzi2.jpeg"
+                alt="Piscinas naturales amplias y ligeramente cálidas para toda la familia"
+                class="activity-card__img w-full h-44 object-cover"
+              />
+              <div class="activity-card__body p-6">
+                <span class="activity-card__tag text-xs font-bold uppercase text-oceano-700">Ambiente Familiar</span>
+                <h3 class="activity-card__title text-xl font-bold text-noche-900 mt-1">Piscinas Naturales Familiares</h3>
+                <p class="activity-card__text text-noche-600 text-sm mt-3 leading-relaxed">
+                  Disfruta de piscinas naturales amplias y ligeramente cálidas, pensadas para que toda la familia pase un día cómodo y agradable.
+                </p>
+              </div>
+            </div>
+            <div class="activity-card__footer px-6 pb-6 pt-2">
+              <a
+                href="#contacto"
+                aria-label="Conoce más sobre Piscinas Naturales Familiares"
+                class="activity-card__btn inline-block w-full text-center bg-bosque-700 hover:bg-bosque-800 text-lienzo-blanco text-sm font-semibold py-2.5 px-4 rounded-boton transition"
+              >
+                Conoce más
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Actividad 4: Masaje Relajante -->
+        <article class="activity-card w-full md:w-1/2 lg:w-1/3 p-3">
+          <div class="activity-card__inner bg-lienzo-blanco border border-noche-200 rounded-tarjeta overflow-hidden shadow-suave h-full flex flex-col justify-between">
+            <div>
+              <img
+                src="masaje1.jpg"
+                alt="Masaje relajante para aliviar el estrés y el cansancio"
+                class="activity-card__img w-full h-44 object-cover"
+              />
+              <div class="activity-card__body p-6">
+                <span class="activity-card__tag text-xs font-bold uppercase text-oceano-700">Relajación</span>
+                <h3 class="activity-card__title text-xl font-bold text-noche-900 mt-1">Masaje Relajante</h3>
+                <p class="activity-card__text text-noche-600 text-sm mt-3 leading-relaxed">
+                  Disfruta de un masaje relajante diseñado para aliviar el estrés y el cansancio, dejando tu cuerpo y mente completamente relajados.
+                </p>
+              </div>
+            </div>
+            <div class="activity-card__footer px-6 pb-6 pt-2">
+              <a
+                href="#contacto"
+                aria-label="Conoce más sobre Masaje Relajante"
+                class="activity-card__btn inline-block w-full text-center bg-bosque-700 hover:bg-bosque-800 text-lienzo-blanco text-sm font-semibold py-2.5 px-4 rounded-boton transition"
+              >
+                Conoce más
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Actividad 5: Cuevas de parto -->
+        <article class="activity-card w-full md:w-1/2 lg:w-1/3 p-3">
+          <div class="activity-card__inner bg-lienzo-blanco border border-noche-200 rounded-tarjeta overflow-hidden shadow-suave h-full flex flex-col justify-between">
+            <div>
+              <img
+                src="cueva2.jpeg"
+                alt="Cuevas naturales vinculadas a las prácticas de parto en agua caliente de la antigüedad"
+                class="activity-card__img w-full h-44 object-cover"
+              />
+              <div class="activity-card__body p-6">
+                <span class="activity-card__tag text-xs font-bold uppercase text-oceano-700">Tradición Ancestral</span>
+                <h3 class="activity-card__title text-xl font-bold text-noche-900 mt-1">Cuevas con aguas termales</h3>
+                <p class="activity-card__text text-noche-600 text-sm mt-3 leading-relaxed">
+                  Conoce las cuevas que evocan los espacios donde en la antigüedad se atendían partos, aprovechando los beneficios del agua caliente.
+                </p>
+              </div>
+            </div>
+            <div class="activity-card__footer px-6 pb-6 pt-2">
+              <a
+                href="#contacto"
+                aria-label="Conoce más sobre Cuevas con aguas termales"
+                class="activity-card__btn inline-block w-full text-center bg-bosque-700 hover:bg-bosque-800 text-lienzo-blanco text-sm font-semibold py-2.5 px-4 rounded-boton transition"
+              >
+                Conoce más
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Actividad 6: Senderismo y puente hamaca -->
+        <article class="activity-card w-full md:w-1/2 lg:w-1/3 p-3">
+          <div class="activity-card__inner bg-lienzo-blanco border border-noche-200 rounded-tarjeta overflow-hidden shadow-suave h-full flex flex-col justify-between">
+            <div>
+              <img
+                src="puentevertical.jpeg"
+                alt="Sendero ecológico con puente hamaca, vegetación y fauna"
+                class="activity-card__img w-full h-44 object-cover"
+              />
+              <div class="activity-card__body p-6">
+                <span class="activity-card__tag text-xs font-bold uppercase text-oceano-700">Aventura y Fauna</span>
+                <h3 class="activity-card__title text-xl font-bold text-noche-900 mt-1">Senderismo y Puente Hamaca</h3>
+                <p class="activity-card__text text-noche-600 text-sm mt-3 leading-relaxed">
+                  Recorre senderos rodeados de abundante vegetación y fauna local, cruza el puente hamaca y admira el paisaje natural.
+                </p>
+              </div>
+            </div>
+            <div class="activity-card__footer px-6 pb-6 pt-2">
+              <a
+                href="#contacto"
+                aria-label="Conoce más sobre Senderismo y Puente Hamaca"
+                class="activity-card__btn inline-block w-full text-center bg-bosque-700 hover:bg-bosque-800 text-lienzo-blanco text-sm font-semibold py-2.5 px-4 rounded-boton transition"
+              >
+                Conoce más
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO Y TRANSCRIPCIÓN -->
+  <section
+    id="video-transcripcion"
+    aria-label="Video y transcripción por voz"
+    class="video-notes bg-lienzo-suave text-noche-900 py-seccion px-4"
+  >
+    <div class="video-notes__container max-w-6xl mx-auto">
+
+      <header class="video-notes__header text-center max-w-2xl mx-auto mb-10">
+        <h2 class="video-notes__title not-italic text-2xl sm:text-3xl font-bold text-oceano-950 mt-1">
+          Conoce Luna Jaguar
+        </h2>
+        <p class="video-notes__subtitle text-noche-600 text-sm sm:text-base mt-2">
+          Observa el recorrido y toma notas en tiempo real por voz o de forma manual.
+        </p>
+      </header>
+
+      <!-- Layout Flexbox Mobile-First (1 columna en móvil -> 2 columnas en lg) -->
+      <div class="video-notes__layout flex flex-col lg:flex-row gap-6 items-stretch">
+
+        <!-- Columna Izquierda: Reproductor de YouTube -->
+        <div class="video-notes__player-col w-full lg:w-7/12 flex flex-col">
+          <div class="video-notes__player-card bg-lienzo-blanco border border-noche-200 rounded-tarjeta p-4 sm:p-5 shadow-suave h-full flex flex-col justify-center">
+            <div class="video-notes__frame-wrap relative w-full aspect-video rounded-boton overflow-hidden bg-noche-950">
+              <iframe
+                id="youtube-player"
+                src="https://www.youtube.com/embed/gOOnAOUJXrM?enablejsapi=1&rel=0"
+                title="Video de presentación de Luna Jaguar"
+                aria-label="Reproductor de video de Luna Jaguar"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                allowfullscreen
+                class="video-notes__iframe w-full h-full border-0"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Panel de Notas y Dictado por Voz -->
+        <aside
+          aria-labelledby="titulo-notas-voz"
+          class="video-notes__notes-col w-full lg:w-5/12 flex flex-col"
+        >
+          <div class="video-notes__notes-card bg-lienzo-blanco border border-noche-200 rounded-tarjeta p-5 sm:p-6 shadow-suave h-full flex flex-col">
+
+            <!-- Cabecera del panel -->
+            <div class="video-notes__panel-header flex items-center justify-between gap-3 pb-3 mb-4 border-b border-noche-200">
+              <h3 id="titulo-notas-voz" class="video-notes__panel-title font-cursiva italic text-lg sm:text-xl font-bold text-oceano-950">
+                Notas y Transcripción por Voz
+              </h3>
+              <span
+                id="estado-microfono"
+                aria-label="Estado del micrófono"
+                aria-live="polite"
+                class="video-notes__status text-xs font-semibold bg-noche-100 text-noche-700 border border-noche-200 px-3 py-1 rounded-pildora shrink-0"
+              >
+                Inactivo
+              </span>
+            </div>
+
+            <!-- Controles de voz -->
+            <div role="group" aria-label="Controles de dictado por voz" class="video-notes__controls flex flex-wrap items-center gap-2 mb-4">
+              <button
+                id="btn-iniciar"
+                type="button"
+                aria-label="Iniciar dictado por voz"
+                class="video-notes__btn video-notes__btn--start bg-oceano-800 hover:bg-oceano-900 disabled:opacity-50 disabled:cursor-not-allowed text-lienzo-blanco text-sm font-semibold px-4 py-2 rounded-boton transition"
+              >
+                Iniciar dictado
+              </button>
+
+              <button
+                id="btn-detener"
+                type="button"
+                disabled
+                aria-label="Detener dictado por voz"
+                class="video-notes__btn video-notes__btn--stop bg-terracota-600 hover:bg-terracota-700 disabled:opacity-40 disabled:cursor-not-allowed text-lienzo-blanco text-sm font-semibold px-4 py-2 rounded-boton transition"
+              >
+                Detener
+              </button>
+
+              <button
+                id="btn-limpiar"
+                type="button"
+                aria-label="Limpiar notas transcritas"
+                class="video-notes__btn video-notes__btn--clear ml-auto bg-lienzo-suave hover:bg-noche-100 text-noche-700 border border-noche-300 text-sm font-medium px-3.5 py-2 rounded-boton transition"
+              >
+                Limpiar
+              </button>
+            </div>
+
+            <!-- Etiqueta y textarea -->
+            <label
+              for="notas-transcripcion"
+              class="video-notes__label text-xs sm:text-sm text-noche-600 mb-2 leading-snug"
+            >
+              Dicta tus comentarios por micrófono mientras observas el video (también puedes editar el texto manualmente):
+            </label>
+
+            <textarea
+              id="notas-transcripcion"
+              rows="10"
+              aria-label="Área de notas y transcripción"
+              placeholder="Presiona 'Iniciar dictado' y habla por el micrófono para tomar notas en tiempo real..."
+              aria-live="polite"
+              class="video-notes__textarea w-full flex-grow bg-lienzo-suave text-noche-900 placeholder:text-noche-500 border border-noche-300 rounded-boton p-3 text-sm leading-relaxed focus:outline-none focus:border-oceano-700 mb-3"
+            ></textarea>
+
+            <!-- Texto intermedio en tiempo real -->
+            <div
+              id="texto-intermedio"
+              aria-label="Transcripción intermedia en tiempo real"
+              aria-live="polite"
+              class="video-notes__interim text-xs italic text-oceano-700 min-h-[1.25rem] mb-3"
+            ></div>
+
+            <!-- Botón de copiar -->
+            <button
+              id="btn-copiar"
+              type="button"
+              aria-label="Copiar notas al portapapeles"
+              class="video-notes__btn video-notes__btn--copy w-full bg-bosque-700 hover:bg-bosque-800 text-lienzo-blanco text-sm font-semibold py-2.5 px-4 rounded-boton transition"
+            >
+              Copiar notas al portapapeles
+            </button>
+
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO Y REDES SOCIALES (FOOTER) -->
+  <footer
+    id="contacto"
+    aria-label="Contacto y redes sociales"
+    class="contact-footer bg-noche-950 text-lienzo-blanco py-12 px-4 border-t border-noche-800"
+  >
+    <div class="contact-footer__container max-w-4xl mx-auto">
+
+      <div class="contact-footer__layout flex flex-col md:flex-row justify-between items-center md:items-start gap-8 text-center md:text-left">
+
+        <!-- Contacto -->
+        <div class="contact-footer__group flex flex-col gap-2">
+          <h2 class="contact-footer__title not-italic text-xl font-bold text-lienzo-blanco">
+            Contáctanos
+          </h2>
+          <a
+            href="tel:+50499878777"
+            aria-label="Llamar al teléfono 9987-8777"
+            class="contact-footer__link text-base sm:text-lg font-semibold text-lienzo-blanco hover:text-oceano-700 transition"
+          >
+            9987-8777
+          </a>
+        </div>
+
+        <!-- Redes Sociales -->
+        <div class="contact-footer__group flex flex-col gap-2">
+          <h2 class="contact-footer__title not-italic text-xl font-bold text-lienzo-blanco">
+            Redes Sociales
+          </h2>
+          <p class="contact-footer__item text-sm sm:text-base text-noche-200">
+            Síguenos en Instagram:
+            <a
+              href="https://instagram.com/LunaJaguarhn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Seguir a Luna Jaguar en Instagram, se abre en una nueva pestaña"
+              class="contact-footer__link font-semibold text-lienzo-blanco hover:text-oceano-700 transition"
+            >
+              @LunaJaguarhn
+            </a>
+          </p>
+          <p class="contact-footer__item text-sm sm:text-base text-noche-200">
+            Correo electrónico:
+            <a
+              href="mailto:Lunajaguar@gmail.com"
+              aria-label="Enviar correo electrónico a Lunajaguar@gmail.com"
+              class="contact-footer__link font-semibold text-lienzo-blanco hover:text-oceano-700 transition"
+            >
+              Lunajaguar@gmail.com
+            </a>
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Línea inferior de derechos de autor -->
+      <div class="contact-footer__bottom mt-8 pt-6 border-t border-noche-800 text-center text-xs text-noche-400">
+        © 2026 Developed by @angieap-code
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
